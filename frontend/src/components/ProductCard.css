@@ -1,0 +1,42 @@
+.pcard { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; position: relative; display: flex; flex-direction: column; transition: all 0.25s; cursor: pointer; }
+.pcard-ai-highlight { border: 2px solid var(--primary); box-shadow: 0 0 0 4px var(--primary-glow); }
+.pcard:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.14); transform: translateY(-4px); }
+
+.pcard-rank { position: absolute; top: 10px; left: 10px; z-index: 5; background: linear-gradient(135deg, #FF9100, #ff7a00); color: white; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 100px; display: flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(255,145,0,0.4); }
+
+.pcard-img-link { display: block; }
+.pcard-img-box { position: relative; height: 200px; overflow: hidden; background: var(--bg3); display: flex; align-items: center; justify-content: center; }
+.pcard-img-box img { max-height: 180px; width: auto; max-width: 100%; object-fit: contain; transition: transform 0.4s; }
+.pcard:hover .pcard-img-box img { transform: scale(1.07); }
+
+.pcard-disc-badge { position: absolute; bottom: 10px; right: 10px; background: var(--red); color: white; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 4px; }
+.pcard-badge { position: absolute; top: 10px; left: 10px; font-size: 9px; }
+
+.wish-btn { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; background: white; border: 1.5px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; box-shadow: var(--shadow); cursor: pointer; transition: all 0.2s; }
+.wish-btn:hover { border-color: var(--red); transform: scale(1.1); }
+.wish-btn.on { border-color: var(--red); background: var(--red-light); }
+
+.pcard-body { padding: 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.pcard-brand { font-size: 11px; font-weight: 600; color: var(--blue); text-transform: uppercase; letter-spacing: 0.5px; }
+.pcard-name { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.2s; }
+.pcard-name:hover { color: var(--primary2); }
+
+.pcard-ai-bar { display: flex; align-items: center; gap: 6px; padding: 6px 8px; background: var(--primary-light); border-radius: 6px; }
+.ai-bar-label { font-size: 9px; font-weight: 700; color: var(--primary2); white-space: nowrap; }
+.ai-bar-track { flex: 1; height: 4px; background: rgba(255,145,0,0.2); border-radius: 2px; overflow: hidden; }
+.ai-bar-fill { height: 100%; background: linear-gradient(90deg, var(--primary), #ff7a00); border-radius: 2px; }
+.ai-bar-val { font-size: 10px; font-weight: 800; color: var(--primary2); }
+
+.pcard-price-row { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.pcard-rupee { font-size: 14px; font-weight: 700; color: var(--text); }
+.pcard-price { font-size: 20px; font-weight: 800; color: var(--text); font-family: var(--fd); }
+.pcard-orig { font-size: 12px; color: var(--muted); text-decoration: line-through; }
+.pcard-save { font-size: 12px; font-weight: 700; color: var(--green); }
+
+.pcard-stock-warn { font-size: 11px; color: var(--red); font-weight: 600; }
+.pcard-delivery { font-size: 11px; color: var(--green); font-weight: 500; }
+
+.pcard-add-btn { margin-top: auto; font-size: 13px; font-weight: 700; padding: 11px; }
+.pcard-add-btn.adding { opacity: 0.8; }
+.pcard-view-btn { font-size: 12px; margin-top: 4px; padding: 8px; border: 1px solid var(--border); border-radius: var(--radius); text-align: center; transition: all 0.2s; color: var(--text2); display: block; }
+.pcard-view-btn:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
